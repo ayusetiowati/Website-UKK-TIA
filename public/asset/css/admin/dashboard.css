@@ -1,0 +1,266 @@
+/* Dashboard Admin Sederhana */
+:root {
+    --primary-color: #4e73df;
+    --primary-light: #e3ebff;
+    --success-color: #1cc88a;
+    --success-light: #d1f7e8;
+    --warning-color: #f6c23e;
+    --warning-light: #fef6e6;
+    --danger-color: #e74a3b;
+    --danger-light: #fbe6e4;
+    --dark-color: #5a5c69;
+    --light-color: #f8f9fc;
+    --shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.1);
+    --transition: all 0.3s ease;
+}
+
+/* Container Utama */
+.dashboard-simple {
+    background-color: #f8f9fc;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header */
+.dashboard-header-simple {
+    margin-bottom: 30px;
+}
+
+.dashboard-header-simple h3 {
+    color: var(--dark-color);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.dashboard-header-simple p {
+    color: #858796;
+    font-size: 0.95rem;
+}
+
+/* Card Statistik */
+.stat-card-simple {
+    border: none;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.stat-card-simple:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1.5rem rgba(58, 59, 69, 0.15);
+}
+
+.stat-card-simple .card-body {
+    padding: 25px;
+}
+
+.stat-card-primary-simple {
+    border-top: 4px solid var(--primary-color);
+}
+
+.stat-card-warning-simple {
+    border-top: 4px solid var(--warning-color);
+}
+
+.stat-card-success-simple {
+    border-top: 4px solid var(--success-color);
+}
+
+.stat-card-simple h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #858796;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-card-simple h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin-bottom: 10px;
+}
+
+.stat-card-simple .stat-info {
+    font-size: 0.85rem;
+    color: #858796;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.stat-card-simple .stat-info .positive {
+    color: var(--success-color);
+}
+
+.stat-card-simple .stat-info .negative {
+    color: var(--danger-color);
+}
+
+/* Container Pengaduan Terbaru */
+.recent-complaints-container {
+    margin-top: 30px;
+}
+
+.recent-complaints-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.recent-complaints-header {
+    background-color: white;
+    padding: 20px 25px;
+    border-bottom: 1px solid #e3e6f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.recent-complaints-header h5 {
+    margin: 0;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+.view-all-link {
+    color: var(--primary-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.view-all-link:hover {
+    color: #224abe;
+    text-decoration: underline;
+}
+
+/* List Pengaduan */
+.complaints-list-simple {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.complaint-item-simple {
+    padding: 20px 25px;
+    border-bottom: 1px solid #e3e6f0;
+    transition: var(--transition);
+    background-color: white;
+}
+
+.complaint-item-simple:last-child {
+    border-bottom: none;
+}
+
+.complaint-item-simple:hover {
+    background-color: #f8f9fc;
+}
+
+.complaint-item-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.complaint-info {
+    flex: 1;
+}
+
+.complaint-title {
+    font-weight: 600;
+    color: var(--dark-color);
+    margin-bottom: 5px;
+    font-size: 1rem;
+}
+
+.complaint-meta {
+    font-size: 0.85rem;
+    color: #858796;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.complaint-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.complaint-status {
+    margin-left: 15px;
+}
+
+/* Status Badges */
+.status-badge-simple {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-waiting-simple {
+    background-color: var(--danger-light);
+    color: var(--danger-color);
+}
+
+.badge-process-simple {
+    background-color: var(--warning-light);
+    color: var(--warning-color);
+}
+
+.badge-completed-simple {
+    background-color: var(--success-light);
+    color: var(--success-color);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .dashboard-simple {
+        padding: 15px;
+    }
+    
+    .stat-card-simple h2 {
+        font-size: 2rem;
+    }
+    
+    .complaint-item-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .complaint-status {
+        margin-left: 0;
+        align-self: flex-start;
+    }
+    
+    .complaint-meta {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .stat-card-simple .card-body {
+        padding: 20px;
+    }
+    
+    .recent-complaints-header {
+        padding: 15px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .complaint-item-simple {
+        padding: 15px 20px;
+    }
+}
